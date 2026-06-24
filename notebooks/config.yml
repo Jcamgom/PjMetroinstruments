@@ -1,0 +1,12 @@
+# config.yaml
+data:
+    raw_data_path: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/data/0_raw"
+    interm_data_path: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/data/1_inter"
+    final_data_path: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/data/2_final"
+    
+modules:
+    modules_path: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/modules"
+
+output:
+    models_path: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/output/models"
+    reports: "/content/drive/MyDrive/[01] Estudios/[99] Maestría CDD ICESI/[21] TDG2/output/reports"
